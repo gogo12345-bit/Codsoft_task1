@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Resume - Gaurang Dhall</title>
+  <style>
+    /* ---------- General Styles ---------- */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #222;
+    }
+
+    h1, h2 {
+      margin: 10px 0;
+    }
+
+    hr {
+      border: 1px solid #ccc;
+    }
+
+    /* ---------- Title Section ---------- */
+    header {
+      background-color: orange;
+      color: blue;
+      text-align: center;
+      padding: 20px;
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    /* ---------- Personal Info ---------- */
+    .profile {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .profile img {
+      height: 150px;
+      width: 150px;
+      border-radius: 50%;
+      object-fit: cover; /* to fit the image */
+      margin-bottom: 10px;
+    }
+
+    .profile h2 {
+      color: red;
+      margin: 5px 0;
+    }
+
+    /* ---------- Section Styles ---------- */
+    section {
+      padding: 20px 40px;
+      background-color: white;
+      margin: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .brown {
+      color: brown;
+    }
+
+    #two {
+      color: blueviolet;
+      margin-left:20px;
+    }
+
+    #three>*{
+      color: white;
+      background-color: chocolate;
+      padding: 15px;
+      border-radius: 12px;
+      margin-left: 0px;
+    }
+
+    /* ---------- Skills ---------- */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .skills li {
+      list-style: none;
+      font-weight: bold;
+      background-color: bisque;
+      color: brown;
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+      
+    }
+
+    .skills li:hover {
+      background-color: #ffdca9;
+      transform: scale(1.05);
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background-color: aquamarine;
+      padding: 20px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    footer a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      background-color: aqua;
+      color: black;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      background-color: #77f0f0;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>My Resume</header>
+
+  <!-- Profile -->
+  <div class="profile">
+    <img src="./Screenshot (38).png" alt="Gaurang Dhall Profile Picture" />
+    <h2>Gaurang Dhall</h2>
+  </div>
+
+  <!-- Summary -->
+  <section>
+    <h2 class="brown">Summary</h2>
+    <p>I am a hard-working college student pursuing B.Tech in Computer Science.</p>
+  </section>
+
+  <!-- Education -->
+  <section>
+    <h2 class="brown">Education</h2>
+    <ul>
+      <li><strong>School:</strong> DPS Dwarka, New Delhi (Passed out 2023)</li>
+      <li><strong>College:</strong> Maharaja Agrasen Institute of Technology (MAIT), Rohini, New Delhi</li>
+      <li>10th Grade (2021): 96%</li>
+      <li>12th Grade (2023): 84%</li>
+      <li>1st Year CGPA: 7.54</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2 class="brown">Skills</h2>
+    <ul class="skills">
+      <li>C</li>
+      <li>C++</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>DSA</li>
+    </ul>
+  </section>
+
+  <!-- Accomplishments -->
+  <section>
+    <h2 id="two">My Accomplishments</h2>
+    <ol id="three">
+      <li>Received a Gold Medal in Class 12th for Academic Performance</li>
+      <li>Joined 3 Technical Societies in College</li>
+      <li>Volunteered in Organizing Tech and Cultural Events</li>
+      <li>Won 1st Position in AIML Workshop cum Hackathon at IIT Delhi and 4th Position in College Ideathon having 40+ Teams</li>
+    </ol>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact Me</p>
+    <hr>
+    <a href="https://www.linkedin.com/in/gaurang-dhall-603155292/" target="_blank">LinkedIn</a>
+    <p>Email: <a href="mailto:gaurangdhall03@gmail.com">gaurangdhall03@gmail.com</a></p>
+  </footer>
+</body>
+</html>
